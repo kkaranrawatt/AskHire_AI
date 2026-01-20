@@ -1,0 +1,11 @@
+# Logs
+logs
+*.log
+/venv
+/DjangoCode/__pycache__/
+/Jobs/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+/resumes
+/profile_pictures
